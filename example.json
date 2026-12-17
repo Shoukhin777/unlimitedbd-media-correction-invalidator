@@ -1,0 +1,19 @@
+{
+  "stages": {
+    "script": [],
+    "audio": [
+      "script"
+    ],
+    "edit": [
+      "audio"
+    ],
+    "thumbnail": [],
+    "release": [
+      "edit",
+      "thumbnail"
+    ]
+  },
+  "changed": [
+    "audio"
+  ]
+}

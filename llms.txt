@@ -1,0 +1,9 @@
+# UnlimitedBD Media Correction Invalidator
+
+> Compute which downstream media-stage approvals become stale after a requested correction to a versioned production dependency graph.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Returns a deterministic invalidation plan only. Does not delete files, revoke approvals, edit media or publish revisions.
